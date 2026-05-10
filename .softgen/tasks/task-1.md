@@ -1,6 +1,6 @@
 ---
 title: Phone frame, navigation, and design system
-status: in_progress
+status: done
 priority: urgent
 type: feature
 tags: [foundation, ui]
