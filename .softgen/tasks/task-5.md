@@ -1,6 +1,6 @@
 ---
 title: Community feed view
-status: todo
+status: done
 priority: medium
 type: feature
 tags: [view, community]
@@ -10,17 +10,18 @@ position: 5
 ---
 
 ## Notes
-Social feed showing posts from fellow flyers with wins, support requests, likes, and comments.
+Social feed where users share wins and ask for support. Shows online count, post input, and feed of community posts.
 
 ## Checklist
-- [ ] Create CommunityView component
-- [ ] Header showing online flyer count
-- [ ] Mock input box ("Share a win or ask for support...")
-- [ ] Feed cards with avatars, names, roles ("Fearless Flyer", "Newbie"), timestamps
-- [ ] At least one post with "Win" badge overlay
-- [ ] Like and comment buttons with mock counts
+- [x] Create CommunityView with header showing online count
+- [x] Add mock input for posting
+- [x] Display 3 community posts with avatars
+- [x] Add role badges (Fearless Flyer, Newbie, Frequent Flyer)
+- [x] Include Win badge for success stories
+- [x] Show interaction buttons (likes, comments)
 
 ## Acceptance
-- Feed displays 3-5 mock posts
+- Header shows online flyers count
+- Feed displays 3 mock posts
 - One post clearly marked as a "Win"
 - Visual hierarchy distinguishes roles and badges

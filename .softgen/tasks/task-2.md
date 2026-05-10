@@ -1,6 +1,6 @@
 ---
 title: Home view
-status: todo
+status: done
 priority: high
 type: feature
 tags: [view, home]
@@ -10,15 +10,15 @@ position: 2
 ---
 
 ## Notes
-Primary landing view showing flight status, SOS access, CBT progress, and daily fact.
+Primary landing view when app opens. Shows flight status, immediate access to support, CBT progress, and daily aviation fact.
 
 ## Checklist
-- [ ] Create HomeView component
-- [ ] Flight ticket card (LHR→DPS, gradient, dotted line with plane icon, "14 days" countdown)
-- [ ] SOS button card ("Anxious right now?" with heart pulse icon)
-- [ ] CBT progress card (current module, time remaining)
-- [ ] Aviation fact card (dark slate, safety fact)
+- [x] Create HomeView with welcome header
+- [x] Add gradient flight ticket card (LHR → DPS, dashed line, plane icon)
+- [x] Add SOS/anxiety support card
+- [x] Add CBT progress module card with progress bar
+- [x] Add aviation fact card
 
 ## Acceptance
-- All 4 cards visible and styled per design system
+- All cards visible and styled per design system
 - Gradient flight card stands out as primary element

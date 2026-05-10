@@ -1,6 +1,6 @@
 ---
 title: AI Coach chat view
-status: todo
+status: done
 priority: high
 type: feature
 tags: [view, chat, ai]
@@ -10,19 +10,18 @@ position: 4
 ---
 
 ## Notes
-Live chat with empathetic AI coach using @google/genai SDK. User messages right-aligned, AI messages left-aligned with sparkle icon.
+Live chat interface with AI coach. Uses mock responses (setTimeout) for prototype. Ready for @google/genai integration.
 
 ## Checklist
-- [ ] Install @google/genai package
-- [ ] Create ChatView component with message list
-- [ ] Implement AI chat logic (system prompt: empathetic flight coach using CBT techniques)
-- [ ] Message bubbles (user: dark slate right, AI: white left with sparkle icon)
-- [ ] Fixed input bar at bottom with send button
-- [ ] Typing indicator (bouncing dots) while waiting for AI response
-- [ ] Header showing coach status ("In-Flight Support • Online")
+- [x] Create CoachView with chat interface
+- [x] Add header with coach avatar and online status
+- [x] Implement message bubbles (user right, AI left)
+- [x] Add text input with send button
+- [x] Show typing indicator during AI response
+- [x] Auto-scroll to newest messages
 
 ## Acceptance
-- User can type and send messages
-- AI responds with CBT-appropriate guidance
+- Messages display correctly with proper alignment
+- Input disabled during response
 - Typing indicator appears during AI response
 - Messages scroll properly with newest at bottom

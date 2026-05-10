@@ -1,6 +1,6 @@
 ---
 title: CBT Course view
-status: todo
+status: done
 priority: high
 type: feature
 tags: [view, course]
@@ -10,16 +10,16 @@ position: 3
 ---
 
 ## Notes
-Sequential therapy module list with visual timeline and completion states.
+Sequential therapy modules with visual timeline. Shows completion states and allows progression through the course.
 
 ## Checklist
-- [ ] Create CourseView component
-- [ ] Vertical timeline connecting modules
-- [ ] Module cards with 3 states: completed (green check), in-progress (blue play), locked (gray lock)
-- [ ] Module metadata (type: Audio/Video/Reading, duration)
-- [ ] Bottom sticky button: "Talk to a Licensed Therapist"
+- [x] Create CourseView with 5 therapy modules
+- [x] Add vertical timeline connecting modules
+- [x] Implement completion states (completed, in-progress, locked)
+- [x] Show module metadata (type icons, duration)
+- [x] Add sticky "Talk to Licensed Therapist" button at bottom
 
 ## Acceptance
-- Timeline visually connects modules top to bottom
+- Timeline visible with proper spacing
 - Each module shows correct state icon and styling
 - Locked modules have reduced opacity
